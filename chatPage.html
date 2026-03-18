@@ -3,37 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alaa Chatboot +</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
-      rel="stylesheet"
-    />
+    <title>Alaa Chatbot+</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./assets/style/chatPageStyle.css" />
   </head>
+
   <body>
-    <button
-      class="mobile-toggle"
-      onclick="document.getElementById('sidebar').classList.toggle('open')"
-    >
+
+    <!-- mobile toggle -->
+    <button class="mobile-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">
       <i class="bi bi-layout-sidebar"></i>
     </button>
 
-    <!--sidebar-->
-    <div id="sidebar" class="sidebar">
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+
       <div class="sidebar-brand">
         <img src="./assets/image/logo.png" alt="logo" />
-        <span
-          >Alaa Eldin <br />
-          Alhallak</span
-        >
+        <span>Alaa Eldin<br>Alhallak</span>
       </div>
 
       <button class="btn newChat">
@@ -51,63 +40,149 @@
       <ul class="conversation-list">
         <li class="conversation-item active">
           <i class="bi bi-chat-dots"></i>
-          <span>CSS responsive Sidebar</span>
+          <span>HTML problems solution</span>
         </li>
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>Bootstrap Layout help</span>
+          <span>Bootstrap layout help</span>
         </li>
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>JavaScript problems solution</span>
+          <span>CSS responsive sidebar</span>
         </li>
       </ul>
 
       <p class="conv-label">Last 7 days</p>
       <ul class="conversation-list">
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>python chatbot setup</span>
+          <span>Python chatbot setup</span>
         </li>
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>React component development</span>
+          <span>React hooks deep dive</span>
         </li>
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>Api integration</span>
+          <span>API integration guide</span>
+        </li>
+        <li class="conversation-item">
+          <i class="bi bi-chat-dots"></i>
+          <span>Tailwind config tips</span>
         </li>
       </ul>
+
       <p class="conv-label">Last 30 days</p>
       <ul class="conversation-list">
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>python chatbot setup</span>
+          <span>Database schema design</span>
         </li>
-        <li class="conversation-item active">
+        <li class="conversation-item">
           <i class="bi bi-chat-dots"></i>
-          <span>React component development</span>
-        </li>
-        <li class="conversation-item active">
-          <i class="bi bi-chat-dots"></i>
-          <span>Api integration</span>
+          <span>Deploy to Vercel</span>
         </li>
       </ul>
 
       <div class="sidebar-spacer"></div>
 
       <div class="profile-box">
-        <img
-          src="./assets/image/تنزيل (3).jpg"
-          width="36px"
-          height="36px"
-          alt=""
-        />
+        <img src="./assets/image/تنزيل (3).jpg" width="36" height="36" />
         <div class="profile-info">
           <span class="profile-name">Muhammed Kher</span>
-          <small>view Profile</small>
+          <small>View profile</small>
         </div>
       </div>
+
     </div>
+
+    <!-- CHAT AREA -->
+    <div class="chat-area">
+      <div class="chat-inner">
+
+        <!-- Message block -->
+        <div class="message-block">
+          <div class="question">
+            <img src="./assets/image/تنزيل (3).jpg" alt="user" />
+            <div class="question-bubble">
+              create a chatbot GPT using python language — what will be the steps for that?
+            </div>
+          </div>
+
+          <div class="answer">
+            <div class="answer-header">
+              <div class="bot-dot">✦</div>
+              <span class="bot-name">Alaa Chatbot+</span>
+            </div>
+            <div class="answer-body">
+              <p class="strong">Sure. Here's the step-by-step breakdown to build a GPT chatbot in Python:</p>
+
+              <p><span class="strong">1. Install required libraries</span><br>
+              You'll need the <code>transformers</code> library from Hugging Face. Install via pip:</p>
+
+              <span style="background: #0b0f1a; border-radius: 8px; padding: 10px 14px; font-family: monospace; font-size: 13px; color: #4f8ef7; display:block; margin-bottom: 14px;">
+                pip install transformers torch
+              </span>
+
+              <p><span class="strong">2. Load a pre-trained GPT model</span><br>
+              GPT comes in several sizes. Choose the one that fits your resource constraints. GPT-Neo 1.3B is a solid starting point — powerful and open-source.</p>
+
+              <p><span class="strong">3. Build the input loop</span><br>
+              Create a simple terminal loop that takes user input, tokenizes it, runs it through the model, and decodes the output.</p>
+
+              <p><span class="strong">4. Tune generation parameters</span><br>
+              Adjust <code>max_length</code>, <code>temperature</code>, and <code>top_p</code> to control output quality and creativity.</p>
+
+              <p>That's the foundation. From there you can wrap it in a Flask API, add memory, or connect a frontend. Good luck.</p>
+            </div>
+
+            <div class="reaction-buttons">
+              <button class="btn btnl like"><i class="bi bi-hand-thumbs-up"></i></button>
+              <button class="btn btnl dislike"><i class="bi bi-hand-thumbs-down"></i></button>
+              <button class="btn btnl copy"><i class="bi bi-clipboard"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- second message block (demo) -->
+        <div class="message-block">
+          <div class="question">
+            <img src="./assets/image/تنزيل (3).jpg" alt="user" />
+            <div class="question-bubble">
+              What model size should I use for a basic chatbot demo?
+            </div>
+          </div>
+
+          <div class="answer">
+            <div class="answer-header">
+              <div class="bot-dot">✦</div>
+              <span class="bot-name">Alaa Chatbot+</span>
+            </div>
+            <div class="answer-body">
+              <p>For a demo: <span class="strong">GPT-Neo 125M</span> or <span class="strong">GPT-2 Small</span>. Runs on CPU, fast enough for prototyping.</p>
+              <p>If you have a GPU with 8GB+ VRAM, step up to <span class="strong">GPT-Neo 1.3B</span> for noticeably better outputs.</p>
+              <p>Avoid anything above 2.7B unless you're running on cloud infrastructure.</p>
+            </div>
+
+            <div class="reaction-buttons">
+              <button class="btn btnl like"><i class="bi bi-hand-thumbs-up"></i></button>
+              <button class="btn btnl dislike"><i class="bi bi-hand-thumbs-down"></i></button>
+              <button class="btn btnl copy"><i class="bi bi-clipboard"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FIXED INPUT -->
+    <div class="fixed-input">
+      <input type="text" placeholder="Ask anything…" />
+      <button>
+        <i class="bi bi-send-fill"></i>
+      </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
