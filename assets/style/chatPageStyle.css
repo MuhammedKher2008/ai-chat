@@ -1,16 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap");
 
 :root {
-  --bg: #0b0f1a;
-  --surface: #111827;
-  --surface-2: #1a2235;
-  --border: rgba(255, 255, 255, 0.06);
-  --accent: #4f8ef7;
-  --accent-glow: rgba(79, 142, 247, 0.25);
-  --accent-2: #e056a0;
-  --text-primary: #f0f4ff;
-  --text-secondary: #8896b0;
-  --text-muted: #4a5568;
+  --bg: #f0f4f8;
+  --surface: #ffffff;
+  --surface-2: #e8eef5;
+  --border: rgba(0, 0, 0, 0.08);
+  --accent: #1B6A9C;
+  --accent-glow: rgba(27, 106, 156, 0.2);
+  --accent-2: #E8174B;
+  --text-primary: #0d1b2a;
+  --text-secondary: #4a5f74;
+  --text-muted: #9aaabb;
   --sidebar-w: 300px;
 }
 
@@ -469,4 +469,23 @@ body {
     left: 50%;
     width: calc(100vw - 32px);
   }
+}
+/* Sidebar brand font rengi isteğe göre */
+.sidebar-brand span {
+  color: var(--text-primary); /* değişmez */
+}
+
+/* Bot dot gradient — logo renklerine hizalandı */
+.bot-dot {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+}
+
+/* newChat button hover (opsiyonel daha koyu ton) */
+.btn.newChat:hover {
+  background: #2580ba;
+}
+
+/* profile-box hover (opsiyonel) */
+.profile-box:hover {
+  background: rgba(27, 106, 156, 0.75);
 }
