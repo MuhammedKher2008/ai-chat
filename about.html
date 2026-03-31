@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O MAS.AI - About Us</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/style/indexStyle.css" />
+    
+    <style>
+      .about-header-bg {
+        position: absolute;
+        top: -15%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100vw;
+        height: 60vh;
+        background: radial-gradient(circle at 20% 40%, rgba(138, 180, 248, 0.4) 0%, transparent 40%),
+                    radial-gradient(circle at 80% 40%, rgba(224, 195, 252, 0.4) 0%, transparent 40%);
+        z-index: -1;
+        filter: blur(80px);
+      }
+      .team-image-main {
+        border-radius: 20px;
+        object-fit: cover;
+        width: 100%;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      }
+      .stat-card {
+        background: white;
+        border: 1px solid rgba(0,0,0,0.05);
+        border-radius: 16px;
+        padding: 24px;
+        height: 100%;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(93, 58, 237, 0.08);
+      }
+      .stat-icon-wrapper {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin-bottom: 24px;
+        border: 4px solid white;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      }
+      .stat-icon-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .target-image-container {
+        position: relative;
+        border-radius: 24px;
+        overflow: hidden;
+        border: 1px solid rgba(0,0,0,0.05);
+      }
+      .check-list-item {
+        color: var(--accent);
+        background: rgba(93, 58, 237, 0.1);
+        width: 20px;
+        height: 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        font-size: 0.8rem;
+        margin-right: 12px;
+      }
+      .team-circle {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin: 0 auto 12px;
+        border: 3px solid white;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      }
+      .team-circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .client-logos-box span {
+        background-color: white;
+        border: 1px solid var(--border);
+        box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg py-3 custom-nav">
+      <div class="container">
+        <!-- Logo -->
+        <a href="index.html" class="navbar-brand d-flex align-items-center">
+          <img src="./assets/image/logo.png" width="45" alt="" />
+          <span
+            class="fw-bold"
+            style="
+              font-family: &quot;Syne&quot;, sans-serif;
+              font-size: 1.25rem;
+            "
+            >Alaa chat bot</span
+          >
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          type="button"
+          class="navbar-toggler border-0"
+          data-bs-target="#navnavv"
+          data-bs-toggle="collapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navnavv">
+          <ul class="navbar-nav mx-auto fn-menu gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"
+                >Home
+                <i class="bi bi-chevron-down ms-1" style="font-size: 0.7em"></i
+              ></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-medium" href="about.html"
+                >Pages
+                <i class="bi bi-chevron-down ms-1" style="font-size: 0.7em"></i
+              ></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Call to Actions -->
+          <div
+            class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 mt-3 mt-lg-0"
+          >
+            <a href="#" class="text-decoration-none nav-link">Sign in</a>
+            <a href="#" class="btn btn-primary rounded-pill px-4 py-2"
+              >Try For Free</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- Header / Hero section -->
+    <div class="position-relative">
+      <div class="about-header-bg"></div>
+      <section class="py-5 mt-2 text-center">
+        <div class="container">
+          <h1 class="display-4 fw-bold title mb-3">About Us</h1>
+          <div class="text-secondary small fw-medium mb-5">
+            <a href="index.html" class="text-secondary text-decoration-none">Home</a> 
+            <i class="bi bi-circle-fill mx-2" style="font-size: 0.2rem; vertical-align: middle;"></i> 
+            <span class="text-dark">About Us</span>
+          </div>
+          
+          <div class="row justify-content-center pt-3">
+            <div class="col-lg-10 position-relative z-1">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80" alt="Team" class="team-image-main" style="max-height: 550px;" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Mission text -->
+    <section class="py-5 my-3 text-center">
+      <div class="container">
+        <h2 class="title fw-bold display-6 mx-auto" style="max-width: 800px; line-height: 1.4;">
+          Founded by three friends with a shared passion to transform the way customers interact with brands.
+        </h2>
+      </div>
+    </section>
+
+    <!-- Stats / Values cards -->
+    <section class="py-4 mb-5">
+      <div class="container">
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4 col-xl-3">
+             <div class="stat-card">
+               <div class="stat-icon-wrapper">
+                 <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Established" />
+               </div>
+               <p class="text-primary text-uppercase fw-bold mb-2" style="font-size: 0.75rem; letter-spacing: 1px;">SINCE 2020</p>
+               <h5 class="fw-bold mb-3">Established</h5>
+               <p class="text-secondary small mb-0" style="line-height: 1.6;">We've helped over 1000+ businesses enhance their customer experience and scale smoothly.</p>
+             </div>
+          </div>
+          <div class="col-md-4 col-xl-3">
+             <div class="stat-card">
+               <div class="stat-icon-wrapper">
+                 <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Fund Raised" />
+               </div>
+               <p class="text-primary text-uppercase fw-bold mb-2" style="font-size: 0.75rem; letter-spacing: 1px;">$10M+ SERIES A</p>
+               <h5 class="fw-bold mb-3">Fund Raised</h5>
+               <p class="text-secondary small mb-0" style="line-height: 1.6;">We've helped over 1000+ businesses enhance their customer experience and scale smoothly.</p>
+             </div>
+          </div>
+          <div class="col-md-4 col-xl-3">
+             <div class="stat-card">
+               <div class="stat-icon-wrapper">
+                 <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Global Brand" />
+               </div>
+               <p class="text-primary text-uppercase fw-bold mb-2" style="font-size: 0.75rem; letter-spacing: 1px;">150+ COUNTRIES</p>
+               <h5 class="fw-bold mb-3">Global Brand</h5>
+               <p class="text-secondary small mb-0" style="line-height: 1.6;">We've helped over 1000+ businesses enhance their customer experience and scale smoothly.</p>
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Target Section (We help achieve...) -->
+    <section class="py-5 my-5">
+      <div class="container">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-lg-5 mb-5 mb-lg-0 pe-lg-5">
+            <div class="target-image-container p-3 mockup-gradient-2 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Our mission" class="rounded-4 w-100" />
+            </div>
+          </div>
+          <div class="col-lg-5 ps-lg-4">
+            <p class="text-primary text-uppercase fw-bold mb-2" style="font-size: 0.8rem; letter-spacing: 1px;">OUR MISSION</p>
+            <h2 class="title fw-bold display-6 mb-4">We help achieve higher customer satisfaction</h2>
+            <p class="text-secondary mb-4 small" style="line-height: 1.8;">
+              Our tools are built around your core workflows to help you interact with users. Create personalized customer journey with AI and automation tools.
+            </p>
+            <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+              <li class="d-flex align-items-center fw-medium small text-dark"><i class="bi bi-check check-list-item"></i> Highly robust & accurate AI models</li>
+              <li class="d-flex align-items-center fw-medium small text-dark"><i class="bi bi-check check-list-item"></i> The best quality for text extraction & synthesis</li>
+              <li class="d-flex align-items-center fw-medium small text-dark"><i class="bi bi-check check-list-item"></i> Seamless integration with all systems</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logos (37,000+ businesses...) -->
+    <section class="py-5 my-5" style="background-color: var(--surface-2);">
+       <div class="container text-center py-4">
+         <h3 class="fw-bold mb-5" style="font-family: 'Syne', sans-serif;">
+           37,000+ businesses in over 150 countries<br>grow with our products
+         </h3>
+         <div class="client-logos client-logos-box d-flex justify-content-center align-items-center gap-3 gap-md-4 flex-wrap px-3">
+           <span class="fs-5 fw-bold px-4 py-3 rounded"><i class="bi bi-asterisk"></i> Jupiter</span>
+           <span class="fs-5 fw-bold px-4 py-3 rounded"><i class="bi bi-droplet-half"></i> dyte</span>
+           <span class="fs-5 fw-bold px-4 py-3 rounded"><i class="bi bi-airplane"></i> terapey</span>
+           <span class="fs-5 fw-bold px-4 py-3 rounded"><i class="bi bi-shield-check"></i> SWISS</span>
+         </div>
+       </div>
+    </section>
+
+    <!-- Team "We exist to consumer interactions" -->
+    <section class="py-5 my-5 text-center">
+      <div class="container">
+        <p class="text-primary text-uppercase fw-bold mb-2" style="font-size: 0.8rem; letter-spacing: 1px;">MEET THE TEAM</p>
+        <h2 class="title fw-bold display-6 mb-5 mx-auto" style="max-width: 600px;">We exist to consumer interactions of every enterprise</h2>
+        
+        <div class="row justify-content-center g-4 mt-4 mx-auto" style="max-width: 900px;">
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #fcd34d;">
+               <img src="https://ui-avatars.com/api/?name=Jerome+Bell&background=random" alt="Jerome Bell" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Jerome Bell</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Product Engineer</p>
+           </div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #6ee7b7;">
+               <img src="https://ui-avatars.com/api/?name=Kristin+Watson&background=random" alt="Kristin Watson" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Kristin Watson</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Senior Engineer</p>
+           </div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #fca5a5;">
+               <img src="https://ui-avatars.com/api/?name=Wade+Warren&background=random" alt="Wade Warren" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Wade Warren</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Lead Designer</p>
+           </div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #c4b5fd;">
+               <img src="https://ui-avatars.com/api/?name=Bessie+Cooper&background=random" alt="Bessie Cooper" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Bessie Cooper</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Design Engineer</p>
+           </div>
+           <div class="w-100 mt-2 d-none d-md-block"></div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #ef4444;">
+               <img src="https://ui-avatars.com/api/?name=Guy+Hawkins&background=random" alt="Guy Hawkins" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Guy Hawkins</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Cloud Architect</p>
+           </div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #fbbf24;">
+               <img src="https://ui-avatars.com/api/?name=Jane+Cooper&background=random" alt="Jane Cooper" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Jane Cooper</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">DevOps Engineer</p>
+           </div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #3b82f6;">
+               <img src="https://ui-avatars.com/api/?name=Devon+Lane&background=random" alt="Devon Lane" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Devon Lane</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Data Engineer</p>
+           </div>
+           <div class="col-6 col-md-3">
+             <div class="team-circle" style="background: #d1d5db;">
+               <img src="https://ui-avatars.com/api/?name=Courtney+Henry&background=random" alt="Courtney Henry" />
+             </div>
+             <h6 class="fw-bold mb-1" style="font-size: 0.95rem;">Courtney Henry</h6>
+             <p class="text-secondary mb-0" style="font-size: 0.8rem;">Frontend Dev</p>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials grid section -->
+    <section class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <p class="text-primary text-uppercase fw-bold mb-2" style="font-size: 0.8rem; letter-spacing: 1px;">TESTIMONIALS</p>
+          <h2 class="title fw-bold display-6 mx-auto" style="max-width: 500px;">See why people like you choose MasAI</h2>
+        </div>
+        <div class="row justify-content-center g-4 mx-auto" style="max-width: 850px;">
+           <div class="col-md-6">
+             <div class="testimonial-card">
+               <div class="d-flex align-items-center mb-3">
+                 <img src="https://ui-avatars.com/api/?name=Darrell+Steward&background=0D8ABC&color=fff" alt="Darrell Steward" class="t-avatar me-3" />
+                 <div>
+                   <h6 class="mb-0 fw-bold">Darrell Steward</h6>
+                   <small class="text-muted">Marketing Director</small>
+                 </div>
+               </div>
+               <div class="stars mb-2">
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+               </div>
+               <h6 class="fw-bold fs-6 mt-3">Pumped Results Live</h6>
+               <p class="text-secondary small mb-0 lh-lg">This platform is out of this world! I've seen a massive growth in our lead quality. Our blogging process has become so much smoother and faster.</p>
+             </div>
+           </div>
+           <div class="col-md-6">
+             <div class="testimonial-card">
+               <div class="d-flex align-items-center mb-3">
+                 <img src="https://ui-avatars.com/api/?name=Wade+Warren&background=F59E0B&color=fff" alt="Wade Warren" class="t-avatar me-3" />
+                 <div>
+                   <h6 class="mb-0 fw-bold">Wade Warren</h6>
+                   <small class="text-muted">Senior Product Manager</small>
+                 </div>
+               </div>
+               <div class="stars mb-2">
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-half"></i>
+               </div>
+               <h6 class="fw-bold fs-6 mt-3">The AI is mind-blowing</h6>
+               <p class="text-secondary small mb-0 lh-lg">I can honestly say this software works amazing. It crafts text that is engaging and publishing ready. It saves me so much time!</p>
+             </div>
+           </div>
+           <div class="col-md-6">
+             <div class="testimonial-card">
+               <div class="d-flex align-items-center mb-3">
+                 <img src="https://ui-avatars.com/api/?name=Jenny+Wilson&background=EF4444&color=fff" alt="Jenny Wilson" class="t-avatar me-3" />
+                 <div>
+                   <h6 class="mb-0 fw-bold">Jenny Wilson</h6>
+                   <small class="text-muted">Content Strategist</small>
+                 </div>
+               </div>
+               <div class="stars mb-2">
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+               </div>
+               <h6 class="fw-bold fs-6 mt-3">Incredible SEO content</h6>
+               <p class="text-secondary small mb-0 lh-lg">I have literally tried everything but this copywriting AI really has been unmatched. The generated text ranks so well and is top notch.</p>
+             </div>
+           </div>
+           <div class="col-md-6">
+             <div class="testimonial-card">
+               <div class="d-flex align-items-center mb-3">
+                 <img src="https://ui-avatars.com/api/?name=Bessie+Cooper&background=8B5CF6&color=fff" alt="Bessie Cooper" class="t-avatar me-3" />
+                 <div>
+                   <h6 class="mb-0 fw-bold">Bessie Cooper</h6>
+                   <small class="text-muted">Freelance Writer</small>
+                 </div>
+               </div>
+               <div class="stars mb-2">
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+                 <i class="bi bi-star-fill"></i>
+               </div>
+               <h6 class="fw-bold fs-6 mt-3">Highly Recommended</h6>
+               <p class="text-secondary small mb-0 lh-lg">This tool is a game changer. The interface is clean, generating posts is fast and the quality is exceptional. Great support too!</p>
+             </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5 my-5 mx-auto" style="max-width: 800px;">
+      <div class="container">
+        <h3 class="fw-bold text-center mb-5" style="font-family: 'Syne', sans-serif;">Frequently Asked Questions</h3>
+        
+        <div class="d-flex flex-column gap-3">
+          <div class="faq-item active">
+             <div class="faq-question d-flex" onclick="this.parentElement.classList.toggle('active')">
+               <div class="d-flex align-items-center gap-3">
+                 <div class="bg-primary bg-opacity-10 faq-icon rounded p-2 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                   <i class="bi bi-chat-square-text-fill"></i>
+                 </div>
+                 <span>How does MasAI works?</span>
+               </div>
+               <i class="bi bi-chevron-down text-secondary ms-2"></i>
+             </div>
+             <div class="faq-answer mt-2">
+               MasAI uses highly advanced AI models to read, parse, and generate high quality text response based on the instructions you provide. Simply feed it a brief prompt and watch the magic happen in seconds.
+             </div>
+          </div>
+          
+          <div class="faq-item">
+             <div class="faq-question d-flex" onclick="this.parentElement.classList.toggle('active')">
+               <div class="d-flex align-items-center gap-3">
+                 <div class="bg-primary bg-opacity-10 faq-icon rounded p-2 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                   <i class="bi bi-chat-square-text-fill"></i>
+                 </div>
+                 <span>How quickly can I get customer support?</span>
+               </div>
+               <i class="bi bi-chevron-down text-secondary ms-2"></i>
+             </div>
+             <div class="faq-answer mt-2">
+               Our customer support team is available 24/7. Pro and Enterprise users have access to dedicated priority chat support for lightning-fast responses within 5 minutes.
+             </div>
+          </div>
+
+          <div class="faq-item">
+             <div class="faq-question d-flex" onclick="this.parentElement.classList.toggle('active')">
+               <div class="d-flex align-items-center gap-3">
+                 <div class="bg-primary bg-opacity-10 faq-icon rounded p-2 d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                   <i class="bi bi-chat-square-text-fill"></i>
+                 </div>
+                 <span>How do I cancel my subscription?</span>
+               </div>
+               <i class="bi bi-chevron-down text-secondary ms-2"></i>
+             </div>
+             <div class="faq-answer mt-2">
+               You can cancel your subscription at any time directly through your account dashboard. No questions asked.
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="py-5 mb-5 container">
+      <div class="cta-banner p-4 p-md-5 d-flex flex-column flex-lg-row align-items-center justify-content-between">
+        <div class="cta-lines"></div>
+        <div class="mb-4 mb-lg-0 text-center text-lg-start">
+          <p class="text-secondary fw-bold small mb-2"><i class="bi bi-calendar-event me-2 text-primary"></i> 14 days free trial</p>
+          <h2 class="title fw-bold display-6 mb-3">Stop wasting time<br>& money on content</h2>
+          <div class="d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap">
+             <span class="text-secondary small fw-medium"><i class="bi bi-check-circle-fill text-success me-1"></i> No credit card required</span>
+             <span class="text-secondary small fw-medium"><i class="bi bi-check-circle-fill text-success me-1"></i> Cancel anytime</span>
+          </div>
+        </div>
+        <div>
+          <a href="#" class="btn btn-primary btn-lg rounded-pill px-5 py-3 fw-bold shadow-sm">Get Started Free</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 mt-5">
+      <div class="container pt-4">
+        <div class="row gy-4 border-bottom pb-5">
+          <!-- Logo & Brand -->
+          <div class="col-lg-4 col-md-6 pe-lg-5">
+             <a href="index.html" class="navbar-brand d-flex align-items-center mb-4 text-decoration-none">
+               <img src="./assets/image/logo.png" width="35" alt="" />
+               <h4 class="fw-bold ms-2 mb-0 text-dark" style="font-family: 'Syne', sans-serif;">MasAI</h4>
+             </a>
+             <div class="d-flex gap-2 mb-4">
+               <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+               <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+               <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+               <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+             </div>
+             <p class="text-muted small mb-0">© 2026 MasAI Inc. All rights reserved.</p>
+          </div>
+          
+          <!-- Links -->
+          <div class="col-lg-2 col-md-6 col-6">
+             <h6 class="fw-bold mb-4">Product</h6>
+             <div class="d-flex flex-column">
+               <a href="#" class="footer-link">Pricing</a>
+               <a href="#" class="footer-link">Updates</a>
+               <a href="#" class="footer-link">Features</a>
+               <a href="#" class="footer-link">Integrations</a>
+               <a href="#" class="footer-link">API Request</a>
+             </div>
+          </div>
+          
+          <div class="col-lg-2 col-md-6 col-6">
+             <h6 class="fw-bold mb-4">Company</h6>
+             <div class="d-flex flex-column">
+               <a href="#" class="footer-link">About Us</a>
+               <a href="#" class="footer-link">Contact</a>
+               <a href="#" class="footer-link">Careers</a>
+               <a href="#" class="footer-link">Blog</a>
+               <a href="#" class="footer-link">Community</a>
+             </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6">
+             <h6 class="fw-bold mb-4">Support</h6>
+             <div class="d-flex flex-column">
+               <a href="#" class="footer-link">Help Center</a>
+               <a href="#" class="footer-link">System Status</a>
+               <a href="#" class="footer-link">Contact Us</a>
+               <a href="#" class="footer-link">Privacy Policy</a>
+               <a href="#" class="footer-link">Terms of Service</a>
+             </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
